@@ -7,7 +7,7 @@
 > **Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) — [https://nicholasmacaskill.com](https://nicholasmacaskill.com)  
 > **Organization:** [Flocano Labs](https://flocanolabs.com) (Sovereign R&D Forge)  
 > **Classification:** `sovereign_system` &nbsp;|&nbsp; **sys_id:** `FL-SAG-01` &nbsp;|&nbsp; **Type:** Multi-Domain Edge Monorepo / Post-Tool Operating System  
-> **Status:** Production — 226 statically generated routes, 60 engineering shards, 17 research monographs  
+> **Status:** Production — 242 statically generated routes, 66 engineering shards, 20 research monographs  
 > **Framework:** Next.js 16 (App Router) | React 19 | Tailwind CSS v4  
 > **Platform:** Apple Silicon (Darwin Mach QoS / Metal Performance Shaders) | **Cloud Footprint:** $0.00/mo  
 > **License:** MIT
@@ -33,6 +33,7 @@
 * **Sibling Project (Bet Bodhi):** [https://github.com/nicholasmacaskill/bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public)
 * **Sibling Project (Verithra):** [https://github.com/nicholasmacaskill/verithra-public](https://github.com/nicholasmacaskill/verithra-public)
 * **Sibling Project (GlassMetric):** [https://github.com/nicholasmacaskill/glassmetric-public](https://github.com/nicholasmacaskill/glassmetric-public)
+* **Sibling Project (EAST High Performance Centre):** [https://github.com/nicholasmacaskill/east-highperformance-hongkong](https://github.com/nicholasmacaskill/east-highperformance-hongkong)
 
 `sameAs:` `["https://softwareasglass.com", "https://flocanolabs.com", "https://nicholasmacaskill.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/software-as-glass", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
 
@@ -61,11 +62,11 @@ Software as Glass operates as a 4-layer sovereign architecture:
 
 ## 📊 System Telemetry & Empirical HUD
 
-The following ground-truth metrics are verified across 226 production routes and live edge deployments:
+The following ground-truth metrics are verified across 242 production routes and live edge deployments:
 
 | Metric Parameter | Production Ground Truth | Verification Description |
 |:---|:---|:---|
-| **build_route_count** | `226 routes` | 100% statically generated in 653ms via Next.js Turbopack |
+| **build_route_count** | `242 routes` | 100% statically generated in <500ms via Next.js Turbopack |
 | **dev_start_latency** | `< 200ms` | Instantaneous local compile with Turborepo & Vite engines |
 | **edge_routing_latency** | `< 15ms` | Vercel Edge Middleware host-header dispatch |
 | **hardware_swap_containment** | `0 active swap` | Darwin Mach kernel taskpolicy QoS thread affinity (97.6% debt drop) |
@@ -88,36 +89,39 @@ The following ground-truth metrics are verified across 226 production routes and
 
 ---
 
-## 🏛️ Sovereign Engineering Dossiers & Architectural Lineage (17 Production Monographs)
+## 🏛️ Sovereign Engineering Dossiers & Architectural Lineage (20 Production Monographs)
 
 > **Architect & Founder:** [Nicholas Alexander MacAskill](https://nicholasmacaskill.com)  
 > **Entity Root:** [Flocano Labs](https://flocanolabs.com) ⇌ [Software as Glass](https://softwareasglass.com)  
-> **Verified Archive:** [17 Research Monographs & 60 Technical Shards](https://flocanolabs.com/case-studies)  
+> **Verified Archive:** [20 Research Monographs & 66 Technical Shards](https://flocanolabs.com/case-studies)  
 > **Format:** 4:5 Portrait // Void Black (`#000000`) // Dossier Cyan (`#38bdf8`) & Invariant Emerald (`#34d399`)
 
 ### Technical Slide Index & Verification Ledger
 
 | Slide | Dossier Code | Venture / Protocol | Title | Key Invariant / Telemetry | Verified Canonical URL |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | `CANONICAL-ENTITY-01` | **Flocano Labs** | **Nicholas Alexander MacAskill** | Founder & CTO, Flocano Labs ⇌ Software as Glass // 6 Protocols · 60 Shards | [`nicholasmacaskill.com`](https://nicholasmacaskill.com) |
-| **02** | `DOSSIER-FSFC-01` | **BayesianPivot** | **Finite-Sample Fractal Calibration** | +0.121 Shift // 62.0% Fleet WR // 92.9% London Open (+12.41R, 152.4 PF) | [`flocanolabs.com/dossier/finite-sample-fractal-calibration`](https://flocanolabs.com/dossier/finite-sample-fractal-calibration) |
-| **03** | `DOSSIER-SOCB-01` | **BayesianPivot** | **Session Opportunity Capacity Bounds** | 12,057 Vetoed Setups // 7,322R Capital Defended // 60.7% Loss Interception | [`flocanolabs.com/dossier/session-opportunity-capacity-bounds`](https://flocanolabs.com/dossier/session-opportunity-capacity-bounds) |
-| **04** | `DOSSIER-RDTLR-01` | **BayesianPivot** | **Thermodynamic Liquidity Routing** | 1,421 Continuous Bars // 50.11% Regime Split // 14-Tier Invariant Crucible | [`flocanolabs.com/dossier/regime-driven-thermodynamic-liquidity-routing`](https://flocanolabs.com/dossier/regime-driven-thermodynamic-liquidity-routing) |
-| **05** | `DOSSIER-ETN-01` | **BayesianPivot** | **Continuous Epistemic Tensor Networks** | Inference: 0.68ms Metal (-5146x) // 78.6% Win Rate // Ruin-Weighted Loss | [`nicholasmacaskill.com/dossier/continuous-epistemic-tensor-networks-asymmetric-ruin-corridor`](https://www.nicholasmacaskill.com/dossier/continuous-epistemic-tensor-networks-asymmetric-ruin-corridor) |
-| **06** | `DOSSIER-ADSR-01` | **BayesianPivot** | **Autonomous Decentralized Settlement Rail** | Hot-Path: < 360ms // +192.6R (BTC/ETH) // Zero-Login Ed25519 Signing | [`nicholasmacaskill.com/dossier/autonomous-decentralized-settlement-rail`](https://www.nicholasmacaskill.com/dossier/autonomous-decentralized-settlement-rail) |
-| **07** | `DOSSIER-TOM-01` | **BayesianPivot** | **Phenomenological Deep Learning** | Tape: < 0.2ms // Inference: MLX 4-bit LoRA On-Chip // Epistemic ToM | [`flocanolabs.com/dossier/phenomenological-deep-learning-epistemic-tom`](https://flocanolabs.com/dossier/phenomenological-deep-learning-epistemic-tom) |
-| **08** | `DOSSIER-3DCM-01` | **BayesianPivot** | **Tri-Axial Invariant Crucible** | 100.0% Mutant Kill Rate // 153/153 Invariants Passed (13.99s) | [`flocanolabs.com/dossier/tri-axial-invariant-crucible`](https://flocanolabs.com/dossier/tri-axial-invariant-crucible) |
-| **09** | `DOSSIER-SLM-01` | **BayesianPivot** | **Continuous Expectancy SLM** | Validation Loss: 0.059 (-96.9%) // Latency: 450ms // Ruin-Weighted | [`flocanolabs.com/dossier/continuous-expectancy-slm-orderflow-matrix`](https://flocanolabs.com/dossier/continuous-expectancy-slm-orderflow-matrix) |
-| **10** | `DOSSIER-DD-01` | **BayesianPivot** | **Deep Darwin Systems Architecture** | Mach Memory Governance // Cold P-Core Sandboxing // Sub-0.20ms | [`flocanolabs.com/dossier/deep-darwin-systems-architecture-real-time-ai-agents`](https://flocanolabs.com/dossier/deep-darwin-systems-architecture-real-time-ai-agents) |
-| **11** | `DOSSIER-PBA-01` | **Bet Bodhi** | **Praxical Breakdown Architecture** | F-03 WR: 45.2% (+171% Edge) // Relay: < 2.8s // Non-Custodial Arbitrage | [`flocanolabs.com/dossier/bodhi-praxical-breakdown-architecture`](https://flocanolabs.com/dossier/bodhi-praxical-breakdown-architecture) |
-| **12** | `DOSSIER-VRT-01` | **Verithra** | **ZK Performance Attestation** | Non-Interactive ZK Proofs // Trustless Allocator Verification Rail | [`flocanolabs.com/dossier/verithra-zk-performance-attestation`](https://flocanolabs.com/dossier/verithra-zk-performance-attestation) |
-| **13** | `DOSSIER-WAL-01` | **GlassMetric** | **POSIX SQLite WAL Telemetry** | Sub-0.12ms Local Logging // 0 Active Swap // Darwin Mach QoS Governance | [`flocanolabs.com/dossier/glassmetric-sqlite-wal-telemetry`](https://flocanolabs.com/dossier/glassmetric-sqlite-wal-telemetry) |
-| **14** | `DOSSIER-GLS-01` | **GlassMetric** | **Epistemic Ledger // Bio-State** | Deterministic Somatic Decompilation // 77 Epistemic Entries | [`flocanolabs.com/dossier/glassmetric-epistemic-ledger-inner-child-reconciliation`](https://flocanolabs.com/dossier/glassmetric-epistemic-ledger-inner-child-reconciliation) |
-| **15** | `DOSSIER-HAIP-01` | **East High Performance Centre** | **Human-Gated Invariant Protocol** | 35/35 Invariants Clean // 140x Faster Resolution // Zero Data Loss | [`nicholasmacaskill.com/dossier/human-gated-agentic-invariant-protocol`](https://www.nicholasmacaskill.com/dossier/human-gated-agentic-invariant-protocol) |
-| **16** | `DOSSIER-EHPC-01` | **East High Performance Centre** | **Database-Level Zero-Trust RLS** | Multi-Tenant RLS // Zero Leakage Across 2,400+ Profiles // Async Wallets | [`nicholasmacaskill.com/dossier/ehpc-rbac-rls`](https://nicholasmacaskill.com/dossier/ehpc-rbac-rls) |
-| **17** | `DOSSIER-SARG-01` | **Software as Glass** | **Sovereign Runtime Governor (SARG)** | Swap Drag: -97.6% // Display Plane: 120 FPS Locked // Darwin Mach | [`flocanolabs.com/dossier/sovereign-agentic-runtime-governor`](https://flocanolabs.com/dossier/sovereign-agentic-runtime-governor) |
-| **18** | `DOSSIER-VEL-01` | **Software as Glass** | **The 10x Velocity Illusion** | O(1) Coordination Tax // Post-Tool UI // Zero Cloud Overhead | [`flocanolabs.com/dossier/velocity-illusion`](https://flocanolabs.com/dossier/velocity-illusion) |
-| **19** | `ENGINEERING-NEXUS-01` | **Flocano Labs** | **The Sovereign Archive** | 17 Monographs // 60 Edge Shards // Interdisciplinary Moat | [`flocanolabs.com/case-studies`](https://flocanolabs.com/case-studies) |
+| **01** | `CANONICAL-ENTITY-01` | **Flocano Labs** | **Nicholas Alexander MacAskill** | Founder & CTO, Flocano Labs ⇌ Software as Glass // 6 Protocols · 66 Shards | [`nicholasmacaskill.com`](https://nicholasmacaskill.com) |
+| **02** | `DOSSIER-MKEG-01` | **Bet Bodhi** | **Multimodal Kinematic Execution Gating** | Vision: < 24s // 31.9% WR vs 22.0% Implied (+35.6% ROI) // 0.00 Drift | [`flocanolabs.com/dossier/multimodal-kinematic-execution-gating`](https://www.flocanolabs.com/dossier/multimodal-kinematic-execution-gating) |
+| **06** | `DOSSIER-AUTOPOIETICA-01` | **EAST ⇌ Verithra** | **Closed-Loop Code Reliability Algorithm** | OOS Precision: 89.2% // 33ms Risk Gate // 8/8 CEGAR RED->GREEN (2.2s) | [`flocanolabs.com/dossier/autopoietica-causal-gap-verification`](https://www.flocanolabs.com/dossier/autopoietica-causal-gap-verification) |
+| **07** | `DOSSIER-EPTS-01` | **BayesianPivot** | **Epistemic Phase Transition Signatures** | 6,562 Bars // 90.5% Noise Rejected // p < 0.00001 (100k Trials) // < 0.20ms | [`flocanolabs.com/dossier/epistemic-phase-transition-signatures`](https://www.flocanolabs.com/dossier/epistemic-phase-transition-signatures) |
+| **08** | `DOSSIER-FSFC-01` | **BayesianPivot** | **Finite-Sample Fractal Calibration** | +0.121 Shift // 62.0% Fleet WR // 92.9% London Open (+12.41R, 152.4 PF) | [`flocanolabs.com/dossier/finite-sample-fractal-calibration`](https://flocanolabs.com/dossier/finite-sample-fractal-calibration) |
+| **06** | `DOSSIER-SOCB-01` | **BayesianPivot** | **Session Opportunity Capacity Bounds** | 12,057 Vetoed Setups // 7,322R Capital Defended // 60.7% Loss Interception | [`flocanolabs.com/dossier/session-opportunity-capacity-bounds`](https://flocanolabs.com/dossier/session-opportunity-capacity-bounds) |
+| **07** | `DOSSIER-RDTLR-01` | **BayesianPivot** | **Thermodynamic Liquidity Routing** | 1,421 Continuous Bars // 50.11% Regime Split // 14-Tier Invariant Crucible | [`flocanolabs.com/dossier/regime-driven-thermodynamic-liquidity-routing`](https://flocanolabs.com/dossier/regime-driven-thermodynamic-liquidity-routing) |
+| **08** | `DOSSIER-ETN-01` | **BayesianPivot** | **Continuous Epistemic Tensor Networks** | Inference: 0.68ms Metal (-5146x) // 78.6% Win Rate // Ruin-Weighted Loss | [`nicholasmacaskill.com/dossier/continuous-epistemic-tensor-networks-asymmetric-ruin-corridor`](https://www.nicholasmacaskill.com/dossier/continuous-epistemic-tensor-networks-asymmetric-ruin-corridor) |
+| **09** | `DOSSIER-ADSR-01` | **BayesianPivot** | **Autonomous Decentralized Settlement Rail** | Hot-Path: < 360ms // +192.6R (BTC/ETH) // Zero-Login Ed25519 Signing | [`nicholasmacaskill.com/dossier/autonomous-decentralized-settlement-rail`](https://www.nicholasmacaskill.com/dossier/autonomous-decentralized-settlement-rail) |
+| **10** | `DOSSIER-TOM-01` | **BayesianPivot** | **Phenomenological Deep Learning** | Tape: < 0.2ms // Inference: MLX 4-bit LoRA On-Chip // Epistemic ToM | [`flocanolabs.com/dossier/phenomenological-deep-learning-epistemic-tom`](https://flocanolabs.com/dossier/phenomenological-deep-learning-epistemic-tom) |
+| **11** | `DOSSIER-3DCM-01` | **BayesianPivot** | **Tri-Axial Invariant Crucible** | 100.0% Mutant Kill Rate // 153/153 Invariants Passed (13.99s) | [`flocanolabs.com/dossier/tri-axial-invariant-crucible`](https://flocanolabs.com/dossier/tri-axial-invariant-crucible) |
+| **12** | `DOSSIER-SLM-01` | **BayesianPivot** | **Continuous Expectancy SLM** | Validation Loss: 0.059 (-96.9%) // Latency: 450ms // Ruin-Weighted | [`flocanolabs.com/dossier/continuous-expectancy-slm-orderflow-matrix`](https://flocanolabs.com/dossier/continuous-expectancy-slm-orderflow-matrix) |
+| **13** | `DOSSIER-DD-01` | **BayesianPivot** | **Deep Darwin Systems Architecture** | Mach Memory Governance // Cold P-Core Sandboxing // Sub-0.20ms | [`flocanolabs.com/dossier/deep-darwin-systems-architecture-real-time-ai-agents`](https://flocanolabs.com/dossier/deep-darwin-systems-architecture-real-time-ai-agents) |
+| **14** | `DOSSIER-PBA-01` | **Bet Bodhi** | **Praxical Breakdown Architecture** | F-03 WR: 45.2% (+171% Edge) // Relay: < 2.8s // Non-Custodial Arbitrage | [`flocanolabs.com/dossier/bodhi-praxical-breakdown-architecture`](https://flocanolabs.com/dossier/bodhi-praxical-breakdown-architecture) |
+| **15** | `DOSSIER-VRT-01` | **Verithra** | **ZK Performance Attestation** | Non-Interactive ZK Proofs // Trustless Allocator Verification Rail | [`flocanolabs.com/dossier/verithra-zk-performance-attestation`](https://flocanolabs.com/dossier/verithra-zk-performance-attestation) |
+| **16** | `DOSSIER-WAL-01` | **GlassMetric** | **POSIX SQLite WAL Telemetry** | Sub-0.12ms Local Logging // 0 Active Swap // Darwin Mach QoS Governance | [`flocanolabs.com/dossier/glassmetric-sqlite-wal-telemetry`](https://flocanolabs.com/dossier/glassmetric-sqlite-wal-telemetry) |
+| **17** | `DOSSIER-GLS-01` | **GlassMetric** | **Epistemic Ledger // Bio-State** | Deterministic Somatic Decompilation // 77 Epistemic Entries | [`flocanolabs.com/dossier/glassmetric-epistemic-ledger-inner-child-reconciliation`](https://flocanolabs.com/dossier/glassmetric-epistemic-ledger-inner-child-reconciliation) |
+| **18** | `DOSSIER-HAIP-01` | **East High Performance Centre** | **Human-Gated Invariant Protocol** | 35/35 Invariants Clean // 140x Faster Resolution // Zero Data Loss | [`nicholasmacaskill.com/dossier/human-gated-agentic-invariant-protocol`](https://www.nicholasmacaskill.com/dossier/human-gated-agentic-invariant-protocol) |
+| **19** | `DOSSIER-EHPC-01` | **East High Performance Centre** | **Database-Level Zero-Trust RLS** | Multi-Tenant RLS // Zero Leakage Across 2,400+ Profiles // Async Wallets | [`nicholasmacaskill.com/dossier/ehpc-rbac-rls`](https://nicholasmacaskill.com/dossier/ehpc-rbac-rls) |
+| **20** | `DOSSIER-SARG-01` | **Software as Glass** | **Sovereign Runtime Governor (SARG)** | Swap Drag: -97.6% // Display Plane: 120 FPS Locked // Darwin Mach | [`flocanolabs.com/dossier/sovereign-agentic-runtime-governor`](https://flocanolabs.com/dossier/sovereign-agentic-runtime-governor) |
+| **21** | `DOSSIER-VEL-01` | **Software as Glass** | **The 10x Velocity Illusion** | O(1) Coordination Tax // Post-Tool UI // Zero Cloud Overhead | [`flocanolabs.com/dossier/velocity-illusion`](https://flocanolabs.com/dossier/velocity-illusion) |
+| **22** | `ENGINEERING-NEXUS-01` | **Flocano Labs** | **The Sovereign Archive** | 20 Monographs // 66 Edge Shards // Interdisciplinary Moat | [`flocanolabs.com/case-studies`](https://flocanolabs.com/case-studies) |
 
 ---
 
@@ -165,7 +169,7 @@ The following ground-truth metrics are verified across 226 production routes and
 
 ---
 
-## 📑 Complete Engineering Dossiers (Shards 01–05)
+## 📑 Complete Engineering Dossiers (Shards 01–06)
 
 ### [01] Sovereign Agentic Runtime Governor (SARG-01)
 
@@ -375,6 +379,16 @@ To establish unshakeable authority in algorithmic discovery engines (Perplexity,
 1. **Deterministic Schema Injection (`JSON-LD`):** Every page dynamically compiles rich microdata (`Person`, `Organization`, `SoftwareApplication`, `TechArticle`, `ItemList`) with bidirectional `sameAs` entity mappings linking Nicholas MacAskill to Flocano Labs, Software as Glass, BayesianPivot, and verified public profiles.
 2. **Host-Aware Sitemaps (`src/app/sitemap.ts`):** Dynamically filters routes based on the requesting `Host` header so search engines only index URLs relevant to that specific spoke domain.
 3. **Machine-Readable Markdown Endpoints (`/ai.txt`, `/llms.txt`):** Provides raw, semantic markdown feeds to AI indexers, ensuring LLMs ingest ground-truth architecture specifications without parsing minified HTML.
+
+---
+
+### [06] Closed-Loop Code Reliability Algorithm (Autopoietica)
+
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `pre_push_latency: 33ms // oos_precision: 89.2% // cegar_surgeon: 8/8_red_to_green // state_homeostasis: 2.2s // poison_pills_killed: 100%` &nbsp;|&nbsp; **dossier_id:** [`autopoietica-causal-gap-verification`](https://www.flocanolabs.com/dossier/autopoietica-causal-gap-verification)
+
+Autonomous two-phase closed-loop software reliability architecture engineered at Flocano Labs and deployed live across East High Performance Centre, Verithra, and the Software as Glass monorepo:
+1. **Phase 1 — Causal Forward-SZZ Risk Engine & 4-Plane Runtime Homeostasis:** Scores uncommitted diffs locally in **33ms** at **89.2% out-of-time top-quintile precision** (surviving a 500-draw permutation null gate), while continuously healing cross-border TLS drops, custodial identity locks, relational entitlement drift, and concept drift in **2.2s**.
+2. **Phase 2 — Isolated Worktree Code Surgeon & Differential `RED -> GREEN` Gate:** Synthesizes minimal AST and iterative counterexample-guided LLM (`CEGAR`) patches inside ephemeral detached git worktrees behind a zero-trust diff firewall, passing **8/8 hermetic adversarial and poison-pill vectors in 16.3s**.
 
 ---
 
