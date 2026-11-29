@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -12 232 224" width="512" height="512" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    
+      <clipPath id="flocano-exp-bp-clip">
+        <polygon points="100,14 118.42,42.34 97.27,98.06 112.39,131.14 62.96,126.39 23.16,132.21" />
+      </clipPath>
+      <linearGradient id="flocano-exp-bp-flank-top" x1="100" y1="14" x2="36" y2="114" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#4a191c" />
+        <stop offset="36%" stop-color="#1c0a0e" />
+        <stop offset="100%" stop-color="#0a0508" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-flank-bot" x1="68" y1="104" x2="24" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#7f1d1d" />
+        <stop offset="55%" stop-color="#330a10" />
+        <stop offset="100%" stop-color="#120509" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-crown-top" x1="99" y1="14" x2="72" y2="104" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fff1e6" />
+        <stop offset="30%" stop-color="#fda4af" />
+        <stop offset="72%" stop-color="#9f1239" />
+        <stop offset="100%" stop-color="#3b0a1a" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-shoulder" x1="100" y1="14" x2="116" y2="88" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#31182c" />
+        <stop offset="48%" stop-color="#140c1f" />
+        <stop offset="100%" stop-color="#1e1133" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-step-groove" x1="66" y1="112" x2="99" y2="96" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#b91c1c" />
+        <stop offset="45%" stop-color="#f97316" />
+        <stop offset="100%" stop-color="#fde047" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-crown-bot" x1="98" y1="98" x2="78" y2="130" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#9a3412" />
+        <stop offset="38%" stop-color="#450a14" />
+        <stop offset="100%" stop-color="#16060d" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-laser" x1="36" y1="118" x2="99" y2="98" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#f97316" stop-opacity="0.78" />
+        <stop offset="60%" stop-color="#fb7185" />
+        <stop offset="100%" stop-color="#fef08a" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-outer-l" x1="100" y1="14" x2="23" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fff7ed" />
+        <stop offset="48%" stop-color="#fb7185" />
+        <stop offset="100%" stop-color="#f97316" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bp-outer-r" x1="100" y1="14" x2="119" y2="43" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fff1f2" />
+        <stop offset="100%" stop-color="#a5b4fc" />
+      </linearGradient>
+    
+
+      <clipPath id="flocano-exp-bb-wing-clip">
+        <polygon points="120.58,45.66 176.95,132.38 116.04,131.42 100.73,97.94" />
+      </clipPath>
+      <linearGradient id="flocano-exp-bb-bowl" x1="104" y1="74" x2="152" y2="134" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1e1b4b" />
+        <stop offset="44%" stop-color="#0c0b24" />
+        <stop offset="100%" stop-color="#050512" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bb-crescent" x1="121" y1="46" x2="177" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#a5b4fc" />
+        <stop offset="28%" stop-color="#6366f1" />
+        <stop offset="68%" stop-color="#312e81" />
+        <stop offset="100%" stop-color="#131136" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bb-tier" x1="112" y1="72" x2="162" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#312e81" />
+        <stop offset="52%" stop-color="#171542" />
+        <stop offset="100%" stop-color="#09091f" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bb-ridge-light" x1="121" y1="46" x2="177" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#e0e7ff" />
+        <stop offset="45%" stop-color="#818cf8" />
+        <stop offset="100%" stop-color="#4f46e5" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bb-outer-r" x1="121" y1="46" x2="177" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#e0e7ff" />
+        <stop offset="50%" stop-color="#818cf8" />
+        <stop offset="100%" stop-color="#3730a3" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-bb-crimson-thread" x1="108" y1="84" x2="152" y2="132" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fb923c" stop-opacity="0.15" />
+        <stop offset="50%" stop-color="#fb923c" stop-opacity="0.85" />
+        <stop offset="100%" stop-color="#fb923c" stop-opacity="0.22" />
+      </linearGradient>
+    
+
+      <linearGradient id="flocano-exp-vt-pillar" x1="72" y1="128" x2="98" y2="186" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#634338" />
+        <stop offset="32%" stop-color="#291c24" />
+        <stop offset="72%" stop-color="#141121" />
+        <stop offset="100%" stop-color="#090812" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-clasp" x1="102" y1="154" x2="122" y2="178" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#272440" />
+        <stop offset="55%" stop-color="#141229" />
+        <stop offset="100%" stop-color="#080714" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-outer" x1="26" y1="135" x2="98" y2="184" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#331c14" />
+        <stop offset="48%" stop-color="#140c0c" />
+        <stop offset="100%" stop-color="#080508" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-wall-top" x1="42" y1="142" x2="64" y2="137" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#050203" />
+        <stop offset="100%" stop-color="#211310" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-wall-molten" x1="64" y1="137" x2="83" y2="169" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fef08a" />
+        <stop offset="28%" stop-color="#f59e0b" />
+        <stop offset="76%" stop-color="#ea580c" />
+        <stop offset="100%" stop-color="#7c2d12" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-wall-bot" x1="42" y1="142" x2="82" y2="169" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#4c2c24" />
+        <stop offset="55%" stop-color="#7c2d12" />
+        <stop offset="100%" stop-color="#d97706" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-core" x1="65" y1="142" x2="50" y2="152" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#5c1e07" />
+        <stop offset="100%" stop-color="#0c0402" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-vt-outer-l" x1="24" y1="135" x2="100" y2="186" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fdba74" />
+        <stop offset="55%" stop-color="#fb923c" />
+        <stop offset="100%" stop-color="#e0e7ff" />
+      </linearGradient>
+    
+
+      <clipPath id="flocano-exp-gm-jewel-clip">
+        <polygon points="116.45,134.62 175.66,135.56 131.04,165.31 114.68,152.29" />
+      </clipPath>
+      <linearGradient id="flocano-exp-gm-lam1" x1="116" y1="134" x2="174" y2="145" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#818cf8" />
+        <stop offset="46%" stop-color="#312e81" />
+        <stop offset="100%" stop-color="#151433" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-gm-lam2-bevel" x1="114" y1="147" x2="164" y2="147" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#ffedd5" />
+        <stop offset="50%" stop-color="#fb7185" />
+        <stop offset="100%" stop-color="#e11d48" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-gm-lam2-face" x1="140" y1="148" x2="128" y2="156" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#9f1239" />
+        <stop offset="52%" stop-color="#3f1229" />
+        <stop offset="100%" stop-color="#150d21" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-gm-lam3-face" x1="132" y1="158" x2="126" y2="166" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#3730a3" />
+        <stop offset="58%" stop-color="#161436" />
+        <stop offset="100%" stop-color="#070717" />
+      </linearGradient>
+      <linearGradient id="flocano-exp-gm-outer-r" x1="176" y1="136" x2="131" y2="165" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#fb923c" stop-opacity="0.82" />
+        <stop offset="100%" stop-color="#818cf8" stop-opacity="0.72" />
+      </linearGradient>
+    
+  </defs>
+  
+  <line x1="100" y1="0" x2="100" y2="200" stroke="rgba(255,255,255,0.08)" stroke-width="0.75" stroke-dasharray="3 4" />
+  <line x1="0" y1="134" x2="200" y2="134" stroke="rgba(255,255,255,0.08)" stroke-width="0.75" stroke-dasharray="3 4" />
+  <circle cx="115" cy="133" r="2.0" fill="rgba(255,255,255,0.72)" />
+  <g>
+  <g transform="translate(-10, -15)">
+    <g clip-path="url(#flocano-exp-bp-clip)">
+        <polygon points="100,14 33.43,116.41 69.68,105.99" fill="url(#flocano-exp-bp-flank-top)" />
+        <polygon points="33.43,116.41 23.16,132.21 62.96,126.39 67.78,111.78" fill="url(#flocano-exp-bp-flank-bot)" />
+        <polygon points="100,14 118.42,42.34 97.27,98.06" fill="url(#flocano-exp-bp-shoulder)" />
+        <polygon points="100,14 69.68,105.99 97.27,98.06" fill="url(#flocano-exp-bp-crown-top)" />
+        <polygon points="67.78,111.78 62.96,126.39 112.39,131.14 99.39,102.69" fill="url(#flocano-exp-bp-crown-bot)" />
+        <polygon points="69.68,105.99 97.27,98.06 99.39,102.69 67.78,111.78" fill="url(#flocano-exp-bp-step-groove)" />
+        <line x1="33.43" y1="116.41" x2="97.27" y2="98.06" stroke="#040203" stroke-width="1.8" />
+        <line x1="29.24" y1="122.86" x2="67.78" y2="111.78" stroke="url(#flocano-exp-bp-laser)" stroke-width="1.15" />
+        <line x1="67.78" y1="111.78" x2="99.39" y2="102.69" stroke="url(#flocano-exp-bp-laser)" stroke-width="1.35" />
+        <line x1="100" y1="14" x2="62.96" y2="126.39" stroke="rgba(253,186,116,0.42)" stroke-width="0.85" />
+        <line x1="100" y1="14" x2="97.27" y2="98.06" stroke="rgba(255,241,242,0.78)" stroke-width="0.95" />
+      </g>
+      <polyline points="118.42,42.34 97.27,98.06 112.39,131.14 62.96,126.39 23.16,132.21" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.85" stroke-linejoin="round" />
+      <line x1="97.27" y1="98.06" x2="112.39" y2="131.14" stroke="#fb7185" stroke-width="0.9" opacity="0.6" />
+      <line x1="23.16" y1="132.21" x2="100" y2="14" stroke="url(#flocano-exp-bp-outer-l)" stroke-width="1.2" stroke-linecap="round" />
+      <line x1="100" y1="14" x2="118.42" y2="42.34" stroke="url(#flocano-exp-bp-outer-r)" stroke-width="1.15" stroke-linecap="round" />
+  </g>
+  <g transform="translate(17, -5)">
+    <g clip-path="url(#flocano-exp-bb-wing-clip)">
+        <polygon points="120.58,45.66 176.95,132.38 116.04,131.42 100.73,97.94" fill="url(#flocano-exp-bb-bowl)" />
+        <path d="M 111.85 68.66 Q 125 113.5 162.33 132.15 L 176.95 132.38 L 120.58 45.66 Z" fill="url(#flocano-exp-bb-tier)" />
+        <path d="M 111.85 68.66 Q 125 113.5 162.33 132.15" fill="none" stroke="#03050b" stroke-width="2.0" />
+        <path d="M 111.85 68.66 Q 125 113.5 162.33 132.15" fill="none" stroke="#818cf8" stroke-width="0.9" opacity="0.46" />
+        <path d="M 120.58 45.66 L 176.95 132.38 Q 131.5 103 120.58 45.66 Z" fill="url(#flocano-exp-bb-crescent)" />
+        <path d="M 120.58 45.66 Q 131.5 103 176.95 132.38" fill="none" stroke="#03060f" stroke-width="2.2" />
+        <path d="M 120.58 45.66 Q 131.5 103 176.95 132.38" fill="none" stroke="url(#flocano-exp-bb-ridge-light)" stroke-width="1.15" />
+        <path d="M 108.27 78.07 Q 122 120.5 151.37 131.98" fill="none" stroke="url(#flocano-exp-bb-crimson-thread)" stroke-width="0.95" />
+      </g>
+      <polyline points="176.95,132.38 116.04,131.42 100.73,97.94 120.58,45.66" fill="none" stroke="rgba(199,210,254,0.28)" stroke-width="0.85" stroke-linejoin="round" />
+      <line x1="120.58" y1="45.66" x2="176.95" y2="132.38" stroke="url(#flocano-exp-bb-outer-r)" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+  <g transform="translate(-13, 14)">
+    <polygon points="23.99,135.33 63.04,129.61 100,186" fill="url(#flocano-exp-vt-outer)" />
+      <polygon points="63.04,129.61 113.25,134.44 111.32,153.71 100,186" fill="url(#flocano-exp-vt-pillar)" />
+      <polygon points="111.32,153.71 128.24,167.17 100,186" fill="url(#flocano-exp-vt-clasp)" />
+      <polygon points="49.4,144 63.2,141.8 76.4,162.2" fill="url(#flocano-exp-vt-core)" />
+      <polygon points="41.5,142.2 64,137 63.2,141.8 49.4,144" fill="url(#flocano-exp-vt-wall-top)" />
+      <polygon points="41.5,142.2 49.4,144 76.4,162.2 83.2,168.8" fill="url(#flocano-exp-vt-wall-bot)" />
+      <polygon points="64,137 83.2,168.8 76.4,162.2 63.2,141.8" fill="url(#flocano-exp-vt-wall-molten)" />
+      <line x1="64" y1="137" x2="83.2" y2="168.8" stroke="#fef08a" stroke-width="1.35" stroke-linecap="round" />
+      <line x1="41.5" y1="142.2" x2="64" y2="137" stroke="rgba(226,232,240,0.34)" stroke-width="0.8" />
+      <line x1="41.5" y1="142.2" x2="83.2" y2="168.8" stroke="#fef08a" stroke-width="0.8" opacity="0.38" />
+      <line x1="63.04" y1="129.61" x2="100" y2="186" stroke="rgba(255,255,255,0.36)" stroke-width="0.9" />
+      <line x1="111.32" y1="153.71" x2="100" y2="186" stroke="rgba(226,232,240,0.22)" stroke-width="0.8" />
+      <polyline points="23.99,135.33 63.04,129.61 113.25,134.44 111.32,153.71 128.24,167.17" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="0.85" stroke-linejoin="round" />
+      <line x1="63.04" y1="129.61" x2="113.25" y2="134.44" stroke="rgba(255,255,255,0.45)" stroke-width="0.95" />
+      <line x1="23.99" y1="135.33" x2="100" y2="186" stroke="url(#flocano-exp-vt-outer-l)" stroke-width="1.15" stroke-linecap="round" />
+      <line x1="100" y1="186" x2="128.24" y2="167.17" stroke="rgba(165,180,252,0.58)" stroke-width="1.1" stroke-linecap="round" />
+  </g>
+  <g transform="translate(16, 15)">
+    <g clip-path="url(#flocano-exp-gm-jewel-clip)">
+        <polygon points="116.45,134.62 175.66,135.56 131.04,165.31 114.68,152.29" fill="#040508" />
+        <rect x="112" y="134" width="66" height="10.6" fill="url(#flocano-exp-gm-lam1)" />
+        <line x1="112" y1="135.4" x2="178" y2="135.4" stroke="#cbd5e1" stroke-width="0.9" opacity="0.55" />
+        <rect x="112" y="147.0" width="66" height="7.6" fill="url(#flocano-exp-gm-lam2-face)" />
+        <rect x="112" y="147.0" width="66" height="1.9" fill="url(#flocano-exp-gm-lam2-bevel)" />
+        <rect x="112" y="157.0" width="66" height="10.0" fill="url(#flocano-exp-gm-lam3-face)" />
+        <line x1="112" y1="157.3" x2="178" y2="157.3" stroke="#94a3b8" stroke-width="0.9" opacity="0.62" />
+        <polygon points="116.45,134.62 130.66,134.85 119.26,155.94 114.68,152.29" fill="#ffffff" opacity="0.09" />
+      </g>
+      <polyline points="131.04,165.31 114.68,152.29 116.45,134.62 175.66,135.56" fill="none" stroke="rgba(226,232,240,0.34)" stroke-width="0.85" stroke-linejoin="round" />
+      <line x1="116.45" y1="134.62" x2="114.68" y2="152.29" stroke="rgba(255,255,255,0.52)" stroke-width="0.95" />
+      <line x1="175.66" y1="135.56" x2="131.04" y2="165.31" stroke="url(#flocano-exp-gm-outer-r)" stroke-width="1.15" stroke-linecap="round" />
+  </g>
+  </g>
+</svg>

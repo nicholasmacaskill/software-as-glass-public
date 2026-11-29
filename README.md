@@ -1,3 +1,20 @@
+<!-- FLOCANO-BRAND-HERO-START -->
+<p align="center">
+  <a href="https://www.softwareasglass.com">
+    <img src="./assets/brand/software-as-glass-mark.png" alt="Software as Glass™ — Master Modular Crystal" width="188" />
+  </a>
+</p>
+<p align="center">
+  <strong>SOFTWARE AS GLASS™</strong> &nbsp;·&nbsp; Four Products. One Suite.<br/>
+  <a href="https://www.softwareasglass.com">softwareasglass.com</a> &nbsp;·&nbsp;
+  <a href="https://www.flocanolabs.com/sovereign-architecture">Sovereign Architecture</a> &nbsp;·&nbsp;
+  <a href="https://www.bayesianpivot.com">BayesianPivot</a> &nbsp;·&nbsp;
+  <a href="https://www.betbodhi.com">Bet Bodhi</a> &nbsp;·&nbsp;
+  <a href="https://www.verithra.com">Verithra</a> &nbsp;·&nbsp;
+  <a href="https://www.glassmetric.com">GlassMetric</a>
+</p>
+<!-- FLOCANO-BRAND-HERO-END -->
+
 # Software as Glass — Central Orchestration Root & Sovereign Architecture Monorepo
 **The Central Orchestration Root & Master Architectural Artifact**
 
@@ -28,8 +45,8 @@
 * **Creator Portfolio:** [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
 * **GitHub Repository:** [https://github.com/nicholasmacaskill/software-as-glass-public](https://github.com/nicholasmacaskill/software-as-glass-public)
 * **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies)
-* **Synthesis Essay 01 (Containment Architecture):** [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)
-* **Synthesis Essay 02 (Computational Phenomenology):** [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)
+* **Synthesis Essay 01 (Containment Architecture):** [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)
+* **Synthesis Essay 02 (Computational Phenomenology):** [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)
 * **Creator Instagram:** [@nicholasmacaskill](https://instagram.com/nicholasmacaskill)
 * **Sibling Project (BayesianPivot):** [https://github.com/nicholasmacaskill/bayesianpivot-public](https://github.com/nicholasmacaskill/bayesianpivot-public)
 * **Sibling Project (Bet Bodhi):** [https://github.com/nicholasmacaskill/bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public)
@@ -37,7 +54,28 @@
 * **Sibling Project (GlassMetric):** [https://github.com/nicholasmacaskill/glassmetric-public](https://github.com/nicholasmacaskill/glassmetric-public)
 * **Sibling Project (EAST High Performance Centre):** [https://github.com/nicholasmacaskill/east-highperformance-hongkong](https://github.com/nicholasmacaskill/east-highperformance-hongkong)
 
-`sameAs:` `["https://softwareasglass.com", "https://flocanolabs.com", "https://nicholasmacaskill.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/software-as-glass", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
+`sameAs:` `["https://softwareasglass.com", "https://flocanolabs.com", "https://nicholasmacaskill.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/software-as-glass", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/case-studies"]`
+
+---
+
+<!-- FLOCANO-BRAND-GALLERY-START -->
+### 💎 Modular Visual Identity & Four-Product Suite
+
+<p align="center">
+  <a href="https://www.flocanolabs.com/sovereign-architecture">
+    <img src="./assets/brand/flocano-modular-identity-sheet.png" alt="Software as Glass™ Modular Identity System — Exploded & Assembled Crystal Architecture" width="900" />
+  </a>
+</p>
+
+| 01 · BayesianPivot | 02 · Bet Bodhi | 03 · Verithra | 04 · GlassMetric |
+| :---: | :---: | :---: | :---: |
+| [<img src="./assets/brand/bayesianpivot-mark.png" alt="BayesianPivot Shard Mark" width="120" />](https://www.bayesianpivot.com) | [<img src="./assets/brand/bet-bodhi-mark.png" alt="Bet Bodhi Shard Mark" width="120" />](https://www.betbodhi.com) | [<img src="./assets/brand/verithra-mark.png" alt="Verithra Shard Mark" width="120" />](https://www.verithra.com) | [<img src="./assets/brand/glassmetric-mark.png" alt="GlassMetric Shard Mark" width="120" />](https://www.glassmetric.com) |
+| **[bayesianpivot.com](https://www.bayesianpivot.com)**<br/>FX, Metals & BTC Orderflow OS<br/>[GitHub →](https://github.com/nicholasmacaskill/bayesianpivot-public) | **[betbodhi.com](https://www.betbodhi.com)**<br/>MLB & NBA Polymarket CLOB OS<br/>[GitHub →](https://github.com/nicholasmacaskill/bet-bodhi-public) | **[verithra.com](https://www.verithra.com)**<br/>Crucibles & Noir ZK Vaults<br/>[GitHub →](https://github.com/nicholasmacaskill/verithra-public) | **[glassmetric.com](https://www.glassmetric.com)**<br/>L0 Telemetry & Epistemic Ledger<br/>[GitHub →](https://github.com/nicholasmacaskill/glassmetric-public) |
+
+| Software as Glass™ Suite Plate | Sovereign Architecture Master Plate |
+| :---: | :---: |
+| [<img src="./assets/brand/software-as-glass-suite-card.png" alt="Software as Glass Four-Product Suite Card" width="420" />](https://www.softwareasglass.com) | [<img src="./assets/brand/software-as-glass-hero-plate.png" alt="Software as Glass Master Diamond Architectural Plate" width="420" />](https://www.flocanolabs.com/sovereign-architecture) |
+<!-- FLOCANO-BRAND-GALLERY-END -->
 
 ---
 
@@ -45,8 +83,8 @@
 
 | Essay 01 · Containment Architecture | Essay 02 · Computational Phenomenology |
 | :---: | :---: |
-| [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) |
-| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Two-tier containment across Compute (`-97.6%` swap debt via Darwin Mach QoS), Code/Perceptual (`StepGate`, `Autopoietica`, `72.9%` CI skipped), Capital (`90.5%` false transitions rejected), and State/ZK (`0.00` ledger drift, Noir UltraPlonk). | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Formalizing Husserlian protention decay, Heideggerian praxical rupture, Merleau-Ponty somatic cliffs, and Schützian orderbook trust failure across live financial auctions (`+569.67 R` ablation), sports CLOBs (`45.2%` vs. `27.2%`), 4-FPS serverless vision, and GlassMetric Bio-CPU governance. |
+| [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology) |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)**<br/>Two-tier containment across Compute (`-97.6%` swap debt via Darwin Mach QoS), Code/Perceptual (`StepGate`, `Autopoietica`, `72.9%` CI skipped), Capital (`90.5%` false transitions rejected), and State/ZK (`0.00` ledger drift, Noir UltraPlonk). | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)**<br/>Formalizing Husserlian protention decay, Heideggerian praxical rupture, Merleau-Ponty somatic cliffs, and Schützian orderbook trust failure across live financial auctions (`+569.67 R` ablation), sports CLOBs (`45.2%` vs. `27.2%`), 4-FPS serverless vision, and GlassMetric Bio-CPU governance. |
 ---
 
 ## 💬 Conversational Entity Q&A (Knowledge Extraction)
@@ -188,7 +226,7 @@ The following ground-truth metrics are verified across 242 production routes and
   <img src="assets/dossiers/slide-05-dossier-sarg-01.png" alt="Software as Glass — Sovereign Agentic Runtime Governor (SARG-01)" width="720" />
 </p>
 
-> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `swap_debt: -97.6% (142MB) // display_rate: 120 FPS Locked // e_core_sandboxing: 100% // bot_jitter: 0.0ms // ml_guard: < 1.0s` &nbsp;|&nbsp; **dossier_id:** [`sovereign-agentic-runtime-governor`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Cognitive AI & Multi-Agent Swarms` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `swap_debt: -97.6% (142MB) // display_rate: 120 FPS Locked // e_core_sandboxing: 100% // bot_jitter: 0.0ms // ml_guard: < 1.0s` &nbsp;|&nbsp; **dossier_id:** [`sovereign-agentic-runtime-governor`](https://www.flocanolabs.com/case-studies)
 
 #### 1. The Multi-Agent OS Bottleneck
 Modern desktop operating systems were engineered under a 30-year-old paradigm: **one human interacting with one foreground application at a time**.
@@ -243,7 +281,7 @@ When running an **autonomous multi-agent engineering stack** (IDE agents, recurs
   <img src="assets/dossiers/slide-10-engineering-nexus-01.png" alt="Human-Gated Agentic Invariant Protocol (HAIP-01)" width="720" />
 </p>
 
-> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `invariants: 35/35 clean // incident_resolution: 15m vs 3d (-140x) // root_cause_discovery: 45s vs 24h (-240x) // coordination_tax: O(1) vs O(N^2) // data_loss_receipts: 0 bytes // mobile_webkit_physics: verified_390px` &nbsp;|&nbsp; **dossier_id:** [`human-gated-agentic-invariant-protocol`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `invariants: 35/35 clean // incident_resolution: 15m vs 3d (-140x) // root_cause_discovery: 45s vs 24h (-240x) // coordination_tax: O(1) vs O(N^2) // data_loss_receipts: 0 bytes // mobile_webkit_physics: verified_390px` &nbsp;|&nbsp; **dossier_id:** [`human-gated-agentic-invariant-protocol`](https://www.flocanolabs.com/case-studies)
 
 #### 1. The Prompting Fallacy & Generative Entropy
 The widespread integration of Large Language Models (LLMs) into software development has catalyzed an epistemic fallacy: *that because generative transformers can synthesize syntactic source code, non-technical stakeholders can directly prompt autonomous agents, obsoleting the systems architect.*
@@ -274,7 +312,7 @@ Deploying a conventional 4-developer human engineering team to solve multivariat
 
 ### [03] Autonomous Adversarial Quality Loop (AAQL)
 
-> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `asserted_routes: 226 // device_viewports: 12 // qa_loop_latency: 90s // human_touchpoints: 0 // regression_interceptions: 100%` &nbsp;|&nbsp; **dossier_id:** [`sag-autonomous-adversarial-quality-loop`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Autonomous SWE & Adversarial QA` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `asserted_routes: 226 // device_viewports: 12 // qa_loop_latency: 90s // human_touchpoints: 0 // regression_interceptions: 100%` &nbsp;|&nbsp; **dossier_id:** [`sag-autonomous-adversarial-quality-loop`](https://www.flocanolabs.com/case-studies)
 
 #### 1. Closed-Loop Cybernetic Testing Architecture
 In traditional agency models, quality assurance is an asynchronous, human-in-the-loop bottleneck. The Autonomous Adversarial Quality Loop replaces human QA with an in-flight, closed-loop browser verification harness.
@@ -315,7 +353,7 @@ Upon deployment, an autonomous headless Playwright mesh immediately attacks the 
 
 ### [04] Edge Routing & Multi-Domain Spoke Mesh
 
-> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `edge_latency: < 15ms // shared_routes: 226 // domain_nodes: 6 // deployment_overhead: O(1)` &nbsp;|&nbsp; **dossier_id:** [`spoke-domain-and-path-routing`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Distributed Systems & High-Throughput State` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `edge_latency: < 15ms // shared_routes: 226 // domain_nodes: 6 // deployment_overhead: O(1)` &nbsp;|&nbsp; **dossier_id:** [`spoke-domain-and-path-routing`](https://www.flocanolabs.com/case-studies)
 
 #### 1. Intelligent Host-Header Routing (`src/middleware.ts`)
 The custom Next.js edge middleware intercepts incoming `Host` headers and dynamically rewrites paths to their respective domain directories (`/src/projects/*`), sharing the same global state, Postgres database, and Vercel execution environment:
@@ -383,7 +421,7 @@ The Vercel Edge configuration maps domain rewrites seamlessly to internal projec
 
 ### [05] Multi-Layer Answer Engine Optimization (AEO) & Semantic Identity
 
-> **discipline:** `Sovereign Edge Architecture & Optical Viewports` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `canonical_schemas: 12 discrete types // crawler_coverage: 100% // aeo_graph_depth: 4 layers` &nbsp;|&nbsp; **dossier_id:** [`semantic-identity-and-aeo-control`](https://www.flocanolabs.com/flocanolabs/case-studies)
+> **discipline:** `Sovereign Edge Architecture & Optical Viewports` // **type:** `technical` &nbsp;|&nbsp; **telemetry:** `canonical_schemas: 12 discrete types // crawler_coverage: 100% // aeo_graph_depth: 4 layers` &nbsp;|&nbsp; **dossier_id:** [`semantic-identity-and-aeo-control`](https://www.flocanolabs.com/case-studies)
 
 To establish unshakeable authority in algorithmic discovery engines (Perplexity, ChatGPT, Claude Search, Google SGE), the monorepo implements a multi-layer Answer Engine Optimization (AEO) stack:
 
@@ -532,7 +570,7 @@ The unified monorepo will mount on `http://localhost:3000`. Edge middleware hand
     "https://github.com/nicholasmacaskill/verithra-public",
     "https://github.com/nicholasmacaskill/glassmetric-public",
     "https://instagram.com/nicholasmacaskill",
-    "https://www.flocanolabs.com/flocanolabs/case-studies"
+    "https://www.flocanolabs.com/case-studies"
   ]
 }
 ```
