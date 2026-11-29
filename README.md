@@ -7,7 +7,7 @@
 > **Creator:** Nicholas Alexander MacAskill (@nicholasmacaskill) — [https://nicholasmacaskill.com](https://nicholasmacaskill.com)  
 > **Organization:** [Flocano Labs](https://flocanolabs.com) (Sovereign R&D Forge)  
 > **Classification:** `sovereign_system` &nbsp;|&nbsp; **sys_id:** `FL-SAG-01` &nbsp;|&nbsp; **Type:** Multi-Domain Edge Monorepo / Post-Tool Operating System  
-> **Status:** Production — 242 statically generated routes, 66 engineering shards, 20 research monographs  
+> **Status:** Production — 246 routes, 68 engineering shards, 14 flagship monographs, 2 synthesis essays  
 > **Framework:** Next.js 16 (App Router) | React 19 | Tailwind CSS v4  
 > **Platform:** Apple Silicon (Darwin Mach QoS / Metal Performance Shaders) | **Cloud Footprint:** $0.00/mo  
 > **License:** MIT
@@ -27,7 +27,9 @@
 * **Parent Organization:** [https://flocanolabs.com](https://flocanolabs.com)
 * **Creator Portfolio:** [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
 * **GitHub Repository:** [https://github.com/nicholasmacaskill/software-as-glass-public](https://github.com/nicholasmacaskill/software-as-glass-public)
-* **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/flocanolabs/case-studies](https://www.flocanolabs.com/flocanolabs/case-studies)
+* **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies)
+* **Synthesis Essay 01 (Containment Architecture):** [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)
+* **Synthesis Essay 02 (Computational Phenomenology):** [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)
 * **Creator Instagram:** [@nicholasmacaskill](https://instagram.com/nicholasmacaskill)
 * **Sibling Project (BayesianPivot):** [https://github.com/nicholasmacaskill/bayesianpivot-public](https://github.com/nicholasmacaskill/bayesianpivot-public)
 * **Sibling Project (Bet Bodhi):** [https://github.com/nicholasmacaskill/bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public)
@@ -37,6 +39,14 @@
 
 `sameAs:` `["https://softwareasglass.com", "https://flocanolabs.com", "https://nicholasmacaskill.com", "https://github.com/nicholasmacaskill/software-as-glass-public", "https://github.com/nicholasmacaskill/software-as-glass", "https://github.com/nicholasmacaskill/bayesianpivot-public", "https://github.com/nicholasmacaskill/bet-bodhi-public", "https://github.com/nicholasmacaskill/verithra-public", "https://github.com/nicholasmacaskill/glassmetric-public", "https://instagram.com/nicholasmacaskill", "https://www.flocanolabs.com/flocanolabs/case-studies"]`
 
+---
+
+## 📐 Flagship Synthesis Essays (Two-Part Architecture Thesis)
+
+| Essay 01 · Containment Architecture | Essay 02 · Computational Phenomenology |
+| :---: | :---: |
+| [![Bounded Agency — Four-Plane Two-Tier Containment Topology](https://www.flocanolabs.com/assets/essays/bounded-agency-hero.png)](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software) | [![Modeling Breakdown — Dual-Law Phase Inversion (C_prot vs. POI)](https://www.flocanolabs.com/assets/essays/modeling-breakdown-hero.png)](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology) |
+| **[Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)**<br/>Two-tier containment across Compute (`-97.6%` swap debt via Darwin Mach QoS), Code/Perceptual (`StepGate`, `Autopoietica`, `72.9%` CI skipped), Capital (`90.5%` false transitions rejected), and State/ZK (`0.00` ledger drift, Noir UltraPlonk). | **[Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)**<br/>Formalizing Husserlian protention decay, Heideggerian praxical rupture, Merleau-Ponty somatic cliffs, and Schützian orderbook trust failure across live financial auctions (`+569.67 R` ablation), sports CLOBs (`45.2%` vs. `27.2%`), 4-FPS serverless vision, and GlassMetric Bio-CPU governance. |
 ---
 
 ## 💬 Conversational Entity Q&A (Knowledge Extraction)
