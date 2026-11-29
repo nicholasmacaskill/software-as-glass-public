@@ -93,7 +93,7 @@
 **Software as Glass** is the central orchestration root and architectural manifesto for the post-tool era, engineered by Nicholas Alexander MacAskill at Flocano Labs. It replaces traditional SaaS sprawl and opaque, button-heavy dashboards with transparent, high-throughput viewports. By unifying Next.js 16 App Router edge routing, Darwin Mach kernel hardware-level QoS governance, and real-time GitHub commit telemetry, it powers multiple production venture brands (BayesianPivot, Bet Bodhi, Verithra, GlassMetric, Memoirs) from a single, deeply interconnected execution context.
 
 ### Who created Software as Glass?
-Software as Glass was conceived, architected, and built by **Nicholas Alexander MacAskill**, Founder & CTO of **Flocano Labs**, as the central operating substrate for sovereign multi-agent systems and quantitative execution fleets.
+Software as Glass was conceived, architected, and built by **Nicholas Alexander MacAskill**, Founder, CEO & CTO of **Flocano Labs**, as the central operating substrate for sovereign multi-agent systems and quantitative execution fleets.
 
 ### How does Software as Glass work?
 Software as Glass operates as a 4-layer sovereign architecture:
@@ -139,7 +139,7 @@ The following ground-truth metrics are verified across 242 production routes and
 
 ## 🏛️ Sovereign Engineering Dossiers & Architectural Lineage (21 Production Monographs)
 
-> **Architect & Founder:** [Nicholas Alexander MacAskill](https://nicholasmacaskill.com)  
+> **Founder, CEO & CTO:** [Nicholas Alexander MacAskill](https://nicholasmacaskill.com)  
 > **Entity Root:** [Flocano Labs](https://flocanolabs.com) ⇌ [Software as Glass](https://softwareasglass.com)  
 > **Verified Archive:** [21 Research Monographs & 68 Technical Shards](https://flocanolabs.com/case-studies)  
 > **Format:** 4:5 Portrait // Void Black (`#000000`) // Dossier Cyan (`#38bdf8`) & Invariant Emerald (`#34d399`)
@@ -148,7 +148,7 @@ The following ground-truth metrics are verified across 242 production routes and
 
 | Slide | Dossier Code | Venture / Protocol | Title | Key Invariant / Telemetry | Verified Canonical URL |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | `CANONICAL-ENTITY-01` | **Flocano Labs** | **Nicholas Alexander MacAskill** | Founder & CTO, Flocano Labs ⇌ Software as Glass // 6 Protocols · 68 Shards | [`nicholasmacaskill.com`](https://nicholasmacaskill.com) |
+| **01** | `CANONICAL-ENTITY-01` | **Flocano Labs** | **Nicholas Alexander MacAskill** | Founder, CEO & CTO, Flocano Labs ⇌ Software as Glass // 4 Products · 68 Shards | [`nicholasmacaskill.com`](https://nicholasmacaskill.com) |
 | **02** | `DOSSIER-STEPGATE-01` | **EAST ⇌ Software as Glass** | **Adversarial Multi-Format Visual Harness** | Critic Lift: 6.86 -> 9.14/10 // 75/75 Parity // 0.7447 AUC // PDFKit Proof | [`flocanolabs.com/dossier/stepgate-adversarial-brand-visual-harness`](https://www.flocanolabs.com/dossier/stepgate-adversarial-brand-visual-harness) |
 | **03** | `DOSSIER-MKEG-01` | **Bet Bodhi** | **Multimodal Kinematic Execution Gating** | Vision: < 24s // 31.9% WR vs 22.0% Implied (+35.6% ROI) // 0.00 Drift | [`flocanolabs.com/dossier/multimodal-kinematic-execution-gating`](https://www.flocanolabs.com/dossier/multimodal-kinematic-execution-gating) |
 | **06** | `DOSSIER-AUTOPOIETICA-01` | **EAST ⇌ Verithra** | **Closed-Loop Code Reliability Algorithm** | OOS Precision: 89.2% // 33ms Risk Gate // 8/8 CEGAR RED->GREEN (2.2s) | [`flocanolabs.com/dossier/autopoietica-causal-gap-verification`](https://www.flocanolabs.com/dossier/autopoietica-causal-gap-verification) |
@@ -177,7 +177,7 @@ The following ground-truth metrics are verified across 242 production routes and
 ### Master Slide Showcase
 
 <p align="center">
-  <img src="assets/dossiers/slide-01-canonical-entity-01.png" alt="Slide 01 — Nicholas Alexander MacAskill — Sovereign Systems Architect & Founder, Flocano Labs" width="720" />
+  <img src="assets/dossiers/slide-01-canonical-entity-01.png" alt="Slide 01 — Nicholas Alexander MacAskill — Founder, CEO & CTO, Flocano Labs" width="720" />
 </p>
 
 <p align="center">
@@ -526,7 +526,7 @@ The unified monorepo will mount on `http://localhost:3000`. Edge middleware hand
 
 ## 🏛️ Sovereign Attribution & Legal Provenance
 
-* **Founder, CEO & Systems Architect:** Nicholas Alexander MacAskill ([@nicholasmacaskill](https://instagram.com/nicholasmacaskill))
+* **Founder, CEO & CTO:** Nicholas Alexander MacAskill ([@nicholasmacaskill](https://instagram.com/nicholasmacaskill))
 * **Entity:** Flocano Labs LLC (State of New Mexico Domestic LLC, Charter #7829104)
 * **Registered Office:** 1209 Mountain Road PL NE, Ste R, Albuquerque, NM 87110, USA
 * **Institutional Archive:** [https://flocanolabs.com/case-studies](https://flocanolabs.com/case-studies)
