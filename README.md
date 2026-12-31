@@ -13,6 +13,7 @@
   <a href="https://www.betbodhi.com">Bet Bodhi</a> &nbsp;·&nbsp;
   <a href="https://www.verithra.com">Verithra</a> &nbsp;·&nbsp;
   <a href="https://www.invarloop.com">InvarLoop</a> &nbsp;·&nbsp;
+  <a href="https://www.hostperimeter.com">HostPerimeter</a> &nbsp;·&nbsp;
   <a href="https://www.glassmetric.com">GlassMetric</a>
 </p>
 <!-- FLOCANO-BRAND-HERO-END -->
@@ -31,6 +32,8 @@
 > **License:** MIT
 
 [![Organization: Flocano Labs](https://img.shields.io/badge/Forge-Flocano_Labs-black.svg)](https://www.flocanolabs.com)
+[![CERN DOI: Bounded Agency](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25813033-0F766E.svg)](https://doi.org/10.5281/zenodo.25813033)
+[![CERN DOI: InvarLoop](https://img.shields.io/badge/CERN%20DOI-10.5281%2Fzenodo.25814758-0F766E.svg)](https://doi.org/10.5281/zenodo.25814758)
 [![Hardware: Apple Silicon](https://img.shields.io/badge/Hardware-Apple_Silicon-black.svg)](https://www.flocanolabs.com/os)
 [![AI Runtime: Apple MLX](https://img.shields.io/badge/Inference-Apple_MLX-0ea5e9.svg)](https://www.bayesianpivot.com)
 [![Verification: InvarLoop](https://img.shields.io/badge/Verification-InvarLoop_Stage_00-emerald.svg)](https://www.invarloop.com)
@@ -53,8 +56,11 @@
 * **Creator Portfolio:** [https://nicholasmacaskill.com](https://nicholasmacaskill.com)
 * **GitHub Repository:** [https://github.com/nicholasmacaskill/software-as-glass-public](https://github.com/nicholasmacaskill/software-as-glass-public)
 * **Technical Dossiers & Case Studies:** [https://www.flocanolabs.com/case-studies](https://www.flocanolabs.com/case-studies)
-* **Synthesis Essay 01 (Containment Architecture):** [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/library/bounded-agency-containing-probabilistic-software)
-* **Synthesis Essay 02 (Computational Phenomenology):** [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/library/modeling-breakdown-computational-phenomenology)
+* **Creator ORCID & Wikidata:** ORCID [`0009-0009-2014-7433`](https://orcid.org/0009-0009-2014-7433) · Wikidata [`Q140384042`](https://www.wikidata.org/wiki/Q140384042)
+* **CERN / Zenodo Preprint #1 (Bounded Agency):** [`10.5281/zenodo.25813033`](https://doi.org/10.5281/zenodo.25813033) · [Bounded Agency: Containing Probabilistic Software Across Six Production Systems](https://www.flocanolabs.com/bounded-agency-containing-probabilistic-software)
+* **CERN / Zenodo Preprint #2 (InvarLoop):** [`10.5281/zenodo.25814758`](https://doi.org/10.5281/zenodo.25814758) · [InvarLoop Six-Plane Verification](https://www.invarloop.com)
+* **Synthesis Essay 02 (Computational Phenomenology):** [Modeling Breakdown: Why Equilibrium Models Decay and Embodied Signals Endure](https://www.flocanolabs.com/modeling-breakdown-computational-phenomenology)
+* **Independent Third-Party CI Receipts (13 Sigstore Proofs):** [verithra-public](https://github.com/nicholasmacaskill/verithra-public) · [bayesianpivot-public](https://github.com/nicholasmacaskill/bayesianpivot-public) · [bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public) · [glassmetric-public](https://github.com/nicholasmacaskill/glassmetric-public)
 * **Creator Instagram:** [@nicholasmacaskill](https://instagram.com/nicholasmacaskill)
 * **Sibling Project (BayesianPivot):** [https://github.com/nicholasmacaskill/bayesianpivot-public](https://github.com/nicholasmacaskill/bayesianpivot-public)
 * **Sibling Project (Bet Bodhi):** [https://github.com/nicholasmacaskill/bet-bodhi-public](https://github.com/nicholasmacaskill/bet-bodhi-public)
